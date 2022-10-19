@@ -17,6 +17,10 @@
 
 `CTRL + ALT + R` Remove Custom Node Highlighting
 
+`CTRL + ALT + I` Identify input nodes
+
 `CTRL + F` Open Simple Search
+
+`SHIFT + SPACE` In-Canvas Simple Search
 
 `CTRL + SHIFT + V` Fancy Paste - Paste Without Wires
